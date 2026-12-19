@@ -24,7 +24,7 @@ The first time the plugin connects, Claude Code opens your browser to sign in to
 
 If you aren't prompted, run `/mcp` and select the `brinker` server to start the sign-in.
 
-Claude works in your default Brinker team. Ask it which teams you belong to to see which one is active.
+If you belong to several Brinker teams, every request names the team it works in: Claude gets the list of your teams when it connects and asks which one you mean if that isn't clear.
 
 ## What Claude can do
 
