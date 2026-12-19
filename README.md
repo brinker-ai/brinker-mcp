@@ -1,61 +1,64 @@
 # Brinker MCP Plugin for Claude Code
 
-Gives Claude Code direct access to Brinker's alert data via the MCP (Model Context Protocol) server.
+Connects Claude Code to [Brinker](https://brinker.ai) through the Brinker MCP server (`https://mcp.brinker.ai/mcp`). Claude can then work with your team's data the way Hans does in the dashboard: query and analyze alerts, manage narratives and assets, build reports, and run the team's skills.
 
 ## Prerequisites
 
-- [Claude Code](https://docs.anthropic.com/en/docs/claude-code) installed
-- A Brinker account (you'll sign in with Google)
+- [Claude Code](https://code.claude.com/docs) installed
+- A Brinker account with access to a team
 
 ## Installation
 
-### 1. Add the Brinker marketplace
+In Claude Code, run `/plugin`, open the **Marketplaces** tab, choose **+ Add Marketplace** and enter `https://github.com/brinker-ai/brinker-mcp`, then install `brinker-mcp-plugin`.
+
+Or from your terminal:
 
 ```bash
 claude plugin marketplace add https://github.com/brinker-ai/brinker-mcp.git
-```
-
-### 2. Install the plugin
-
-```bash
 claude plugin install brinker-mcp-plugin@brinker-mcp
 ```
 
-### 3. Authenticate
+## Sign in
 
-Start Claude Code in any project:
+The first time the plugin connects, Claude Code opens your browser to sign in to Brinker. Use the same account you use for the dashboard (Google or email and password). The token is cached locally, so you only sign in again when it expires.
+
+If you aren't prompted, run `/mcp` and select the `brinker` server to start the sign-in.
+
+Claude works in your default Brinker team. Ask it which teams you belong to to see which one is active.
+
+## What Claude can do
+
+The plugin gives Claude the same tools Hans uses, except the few that only render inside the dashboard chat (such as inline charts). For example:
+
+> "What are people saying about our CEO this week?"
+
+> "Which narratives grew fastest in the last 7 days, and who amplified them?"
+
+> "Add a monitored asset for our new product name."
+
+> "Build a report on the election narratives and add a sentiment widget."
+
+### Skills
+
+Brinker's workflows come as skills: playbooks for things like querying alerts, amplification forensics, report authoring and narrative takedowns. Your team's own skills, the ones saved in the dashboard or with Hans, are included too.
+
+When Claude connects, the server sends the list of skills available to your team, and Claude loads a skill's full instructions when a request matches it. Skills live on the server, so a skill your team adds or edits shows up in your next session without updating the plugin.
+
+## Updating
 
 ```bash
-claude
+claude plugin marketplace update brinker-mcp
 ```
-
-The first time the plugin connects, it will open your browser to sign in with your Brinker account (Google SSO). After signing in, the OAuth token is cached locally — you won't need to sign in again until it expires.
-
-If you see an authentication prompt or error on first use, type `/mcp` in Claude Code to manage the connection and re-trigger the auth flow.
-
-## Usage
-
-Once connected, Claude Code can use the `getAlerts` tool to query your Brinker alerts. For example:
-
-> "Show me the latest 10 alerts from report X"
-
-> "How many alerts were detected this week in report Y?"
 
 ## Troubleshooting
 
-### Authentication fails or token is rejected
+### Sign-in fails or the token is rejected
 
-Reset the cached OAuth token and re-authenticate:
+Run `/mcp`, select the `brinker` server, clear its authentication, then sign in again.
 
-```
-/mcp
-```
+### "User has no configured team" or "Team not configured"
 
-Select the Brinker server, choose "Reset auth", then try again.
-
-### "Service not found" error
-
-Make sure you're signing in with an email that has access to a Brinker team. Contact the Brinker engineering team if your account isn't configured.
+The account you signed in with isn't a member of a Brinker team. Sign in with the account you use for the dashboard, or ask your team admin to add you.
 
 ## Support
 
