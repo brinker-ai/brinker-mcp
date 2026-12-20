@@ -28,7 +28,7 @@ You can work in any Brinker team you belong to. Every request names its team: Cl
 
 ## What Claude can do
 
-The plugin gives Claude the same tools Hans uses, except the few that only render inside the dashboard chat (such as inline charts). For example:
+The plugin gives Claude the same tools Hans uses, except `show_chart`, which only renders in the dashboard chat, and the AI image and video generators. For example:
 
 > "What are people saying about our CEO this week?"
 
