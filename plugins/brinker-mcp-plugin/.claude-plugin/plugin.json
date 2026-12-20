@@ -1,5 +1,13 @@
 {
   "name": "brinker-mcp-plugin",
-  "description": "Allows you to use the Brinker MCP server",
-  "version": "1.0.7"
+  "displayName": "Brinker",
+  "description": "Narrative intelligence from Brinker: query your team's alerts, track narratives and assets, build reports and run takedowns and responses.",
+  "version": "1.1.0",
+  "author": {
+    "name": "Brinker",
+    "url": "https://www.brinker.ai"
+  },
+  "homepage": "https://github.com/brinker-ai/brinker-mcp",
+  "privacyPolicyUrl": "https://www.brinker.ai/privacypolicy",
+  "license": "MIT"
 }
