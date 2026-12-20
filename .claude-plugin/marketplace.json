@@ -1,5 +1,6 @@
 {
   "name": "brinker-mcp",
+  "description": "Plugins for the Brinker narrative intelligence platform.",
   "owner": {
     "name": "Brinker"
   },
@@ -7,7 +8,7 @@
     {
       "name": "brinker-mcp-plugin",
       "source": "./plugins/brinker-mcp-plugin",
-      "description": "Allows you to use the Brinker MCP server"
+      "description": "Narrative intelligence from Brinker: query your team's alerts, track narratives and assets, build reports and run takedowns and responses."
     }
   ]
 }
