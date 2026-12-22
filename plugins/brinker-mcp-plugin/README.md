@@ -28,7 +28,7 @@ You can work in any Brinker team you belong to. Every request names its team: Cl
 
 ## What Claude can do
 
-The plugin gives Claude the same tools Hans uses, except `show_chart`, which only renders in the dashboard chat, and the AI image and video generators. For example:
+The plugin gives Claude the tools Hans uses, except these, which stay in the dashboard: `show_chart`, the AI image and video generators, the lookup of a person's contact details, and browsing that clicks, types or signs in to a website. Claude can still read a public page. For example:
 
 > "What are people saying about our CEO this week?"
 
@@ -68,7 +68,27 @@ The plugin itself runs no code and stores nothing. It tells Claude Code where th
 
 When Claude calls a Brinker tool, the tool's name and arguments go to that server, signed with your Brinker account, and the result comes back into your conversation. Brinker logs each call (your account, the team, the tool and its arguments, and the app that made it) for security and usage tracking. Your conversation itself is not sent to Brinker.
 
-Tools that write (creating assets, editing reports, sending email, publishing a post) change your team's real data.
+## What Claude can do in your name
+
+Some tools act: they change your team's real data or reach people outside it. They are marked as write tools, so your Claude app can ask for your approval before each call.
+
+- **Send email:** to members of your own Brinker team only, from Brinker's assistant address.
+- **Publish a post:** now or scheduled, from the social accounts your team connected to Brinker. The post goes out under that account's own name.
+- **File a takedown request:** an email from Brinker to a platform's takedown address, or to a contact address a website publishes, sent only after you approve the recipients and the text. You are copied and replies go to you.
+- **Distribute a press release:** to newswires and news sites, and retract one while it is still in editorial review.
+- **Request influencer outreach,** and accept or reject an influencer's offer (see below).
+- **Delete:** assets, narratives, saved queries, issues and team skills.
+- **Change settings:** what your team monitors, its collection schedule and its description.
+
+Press releases and influencer bookings are paid Brinker services. No payment is made through the plugin: your organization is billed by Brinker, as an existing customer, outside it.
+
+### Influencer outreach
+
+Brinker contacts only creators who list themselves on a sponsorship marketplace as open to paid sponsorship requests. It writes to them through that marketplace, under Brinker's name, and says it writes on behalf of a client: your company, by the name your team chose, once your team has saved its brief. A creator who declines is thanked and not pressed, and while the outreach issue is closed or paused in Brinker, Brinker writes nothing to that creator.
+
+## Whose content Brinker reads
+
+Brinker analyzes content that was published publicly: social media posts and profiles, news and web pages. It does not record calls, meetings or private conversations, and it does not join them. When Claude watches or transcribes a video, it is one that was already posted publicly or one you attached yourself.
 
 - Privacy policy: https://www.brinker.ai/privacypolicy
 - Terms: https://www.brinker.ai/terms
