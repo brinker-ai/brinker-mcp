@@ -70,7 +70,7 @@ When Claude calls a Brinker tool, the tool's name and arguments go to that serve
 
 ## What Claude can do in your name
 
-Some tools act: they change your team's real data or reach people outside it. They are marked as write tools, so your Claude app can ask for your approval before each call.
+Some tools act: they change your team's real data or reach people outside it. The server marks each of them as a tool that writes.
 
 - **Send email:** to members of your own Brinker team only, from Brinker's assistant address.
 - **Publish a post:** now or scheduled, from the social accounts your team connected to Brinker. The post goes out under that account's own name.
@@ -80,7 +80,7 @@ Some tools act: they change your team's real data or reach people outside it. Th
 - **Delete:** assets, narratives, saved queries, issues and team skills.
 - **Change settings:** what your team monitors, its collection schedule and its description.
 
-Press releases and influencer bookings are paid Brinker services. No payment is made through the plugin: your organization is billed by Brinker, as an existing customer, outside it.
+Press releases and influencer bookings are paid Brinker services. Ordering a release or accepting an influencer's offer commits your team to its price, which Brinker bills to your organization as an existing customer. The plugin takes no payment details and moves no money.
 
 ### Influencer outreach
 
@@ -89,6 +89,8 @@ Brinker contacts only creators who list themselves on a sponsorship marketplace 
 ## Whose content Brinker reads
 
 Brinker analyzes content that was published publicly: social media posts and profiles, news and web pages. It does not record calls, meetings or private conversations, and it does not join them. When Claude watches or transcribes a video, it is one that was already posted publicly or one you attached yourself.
+
+The plugin does not generate images, video or audio with AI. A video clip Claude creates is cut from your team's collected videos.
 
 - Privacy policy: https://www.brinker.ai/privacypolicy
 - Terms: https://www.brinker.ai/terms
