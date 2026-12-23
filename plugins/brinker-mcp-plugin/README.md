@@ -74,11 +74,13 @@ Some tools act: they change your team's real data or reach people outside it. Th
 
 - **Send email:** to members of your own Brinker team only, from Brinker's assistant address.
 - **Publish a post:** now or scheduled, from the social accounts your team connected to Brinker. The post goes out under that account's own name.
-- **File a takedown request:** an email from Brinker to a platform's takedown address, or to a contact address a website publishes, sent only after you approve the recipients and the text. You are copied and replies go to you.
+- **File a takedown request:** an email from Brinker to a platform's takedown address, or to a contact address a website publishes. Claude is told to send it only after you approve the recipients and the text. You are copied and replies go to you.
 - **Distribute a press release:** to newswires and news sites, and retract one while it is still in editorial review.
 - **Request influencer outreach,** and accept or reject an influencer's offer (see below).
-- **Delete:** assets, narratives, saved queries, issues and team skills.
+- **Delete:** assets, narratives, saved queries, reports, issues and team skills.
 - **Change settings:** what your team monitors, its collection schedule and its description.
+
+Claude does these when you ask. One thing runs later without asking again: an issue you put on a schedule in Brinker can email your team, or publish a post you approved, when its time comes.
 
 Press releases and influencer bookings are paid Brinker services. Ordering a release or accepting an influencer's offer commits your team to its price, which Brinker bills to your organization as an existing customer. The plugin takes no payment details and moves no money.
 
@@ -88,7 +90,9 @@ Brinker contacts only creators who list themselves on a sponsorship marketplace 
 
 ## Whose content Brinker reads
 
-Brinker analyzes content that was published publicly: social media posts and profiles, news and web pages. It does not record calls, meetings or private conversations, and it does not join them. When Claude watches or transcribes a video, it is one that was already posted publicly or one you attached yourself.
+Brinker collects publicly published content about the topics, brands and accounts your team chose to monitor, which can include named people, and stores it for your team: social media posts and profiles, news and web pages. It does what any visitor could do by hand. It does not sign in to other people's accounts or read their private messages, and it does not record or join calls or meetings. Authors are not notified. When Claude watches or transcribes a video, it is one that was already posted publicly or one you attached yourself.
+
+Besides that, Claude reads your team's own data in Brinker: its settings, its member list, its past chats with Hans and the social accounts your team connected.
 
 The plugin does not generate images, video or audio with AI. A video clip Claude creates is cut from your team's collected videos.
 
